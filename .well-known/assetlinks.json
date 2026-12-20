@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.forevertail.nadishodhana",
+      "sha256_cert_fingerprints": [
+        "18:74:1C:5F:B1:D3:F6:E3:4E:6E:8F:9B:93:9F:03:A3:46:32:2D:C0:54:D1:5C:34:59:54:45:02:B7:DB:CC:45"
+      ]
+    }
+  }
+]
