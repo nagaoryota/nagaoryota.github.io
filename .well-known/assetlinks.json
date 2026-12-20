@@ -1,11 +1,14 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.forevertail.nadishodhana",
       "sha256_cert_fingerprints": [
-        "18:74:1C:5F:B1:D3:F6:E3:4E:6E:8F:9B:93:9F:03:A3:46:32:2D:C0:54:D1:5C:34:59:54:45:02:B7:DB:CC:45"
+        "18:74:1C:5F:B1:D3:F6:E3:4E:6E:8F:9B:93:9F:03:A3:46:32:2D:C0:54:D1:5C:34:59:54:45:02:B7:DB:CC:45",
+        "41:CA:5B:60:6B:F6:82:A7:DD:7F:13:74:3B:5A:EB:C0:E9:66:1C:12:A7:61:D2:FA:7A:F9:EE:4C:F0:21:61:15"
       ]
     }
   }
